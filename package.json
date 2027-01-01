@@ -32,8 +32,8 @@
     "wrangler": "^4.167.0"
   },
   "dependencies": {
-    "@clerk/backend": "^3.32.0",
-    "@clerk/vue": "^2.5.27",
+    "@clerk/backend": "^3.41.0",
+    "@clerk/vue": "^2.5.37",
     "yaml": "^2.9.1"
   },
   "overrides": {
